@@ -1,2 +1,6 @@
-# ICT-Lab-portfolio-2026-CE-121
-My first repo
+My name is Uzair. 
+This is my first task for aict lab .
+my subjects are  
+- calulus
+- pakistan studies
+- islamics studies
